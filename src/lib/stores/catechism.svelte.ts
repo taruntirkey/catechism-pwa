@@ -14,6 +14,9 @@ let fontSize = $state<'sm' | 'base' | 'lg' | 'xl'>('base');
 let isLoading = $state(false);
 let error = $state<string | null>(null);
 let index = $state.raw<MiniSearch<CatechismParagraph> | null>(null);
+let highlightedParagraphId = $state<number | null>(null);
+let bookmarksOnly = $state(false);
+let highlightTimer: ReturnType<typeof setTimeout> | null = null;
 
 function loadLocalPreferences() {
 	if (typeof localStorage === 'undefined') return;
@@ -81,6 +84,28 @@ export function setFontSize(size: 'sm' | 'base' | 'lg' | 'xl') {
 	if (typeof localStorage !== 'undefined') localStorage.setItem('ccc_font_size', size);
 }
 
+export function setSearchQuery(query: string) {
+	searchQuery = query;
+}
+
+export function setSelectedPillar(pillar: PillarId | null) {
+	selectedPillar = pillar;
+}
+
+export function setSelectedLiturgicalId(id: string | null) {
+	selectedLiturgicalId = id;
+}
+
+export function setActiveSectionFilter(
+	filter: { part?: PillarId; section?: string; chapter?: string } | null
+) {
+	activeSectionFilter = filter;
+}
+
+export function setBookmarksOnly(enabled: boolean) {
+	bookmarksOnly = enabled;
+}
+
 let filteredParagraphs = $derived.by(() => {
 	let result = paragraphs;
 	if (selectedPillar) result = result.filter((paragraph) => paragraph.part === selectedPillar);
@@ -105,28 +130,41 @@ let filteredParagraphs = $derived.by(() => {
 });
 
 export function jumpToParagraph(id: number) {
-	searchQuery = '';
+	searchQuery = String(id);
 	selectedPillar = null;
 	selectedLiturgicalId = null;
 	activeSectionFilter = null;
-
-	queueMicrotask(() => {
-		const element = document.getElementById(`paragraph-${id}`);
-		element?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-		element?.focus({ preventScroll: true });
-	});
+	bookmarksOnly = false;
+	highlightedParagraphId = id;
+	if (highlightTimer) clearTimeout(highlightTimer);
+	highlightTimer = setTimeout(() => {
+		highlightedParagraphId = null;
+		highlightTimer = null;
+	}, 2500);
 }
 
-export {
-	paragraphs,
-	liturgicalEntries,
-	searchQuery,
-	selectedPillar,
-	selectedLiturgicalId,
-	activeSectionFilter,
-	bookmarks,
-	fontSize,
-	isLoading,
-	error,
-	filteredParagraphs
+export const catechismStore = {
+	get paragraphs() { return paragraphs; },
+	get liturgicalEntries() { return liturgicalEntries; },
+	get searchQuery() { return searchQuery; },
+	get selectedPillar() { return selectedPillar; },
+	get selectedLiturgicalId() { return selectedLiturgicalId; },
+	get activeSectionFilter() { return activeSectionFilter; },
+	get bookmarks() { return bookmarks; },
+	get fontSize() { return fontSize; },
+	get isLoading() { return isLoading; },
+	get error() { return error; },
+	get filteredParagraphs() { return filteredParagraphs; },
+	get highlightedParagraphId() { return highlightedParagraphId; },
+	get bookmarksOnly() { return bookmarksOnly; },
+	init,
+	setBookmarks,
+	toggleBookmark,
+	setFontSize,
+	setSearchQuery,
+	setSelectedPillar,
+	setSelectedLiturgicalId,
+	setActiveSectionFilter,
+	setBookmarksOnly,
+	jumpToParagraph
 };
