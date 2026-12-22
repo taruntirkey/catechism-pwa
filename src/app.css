@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+	font-family: 'Inter', sans-serif;
+	color-scheme: light;
+	--app-background: #faf8f5;
+	--app-foreground: #292524;
+	--pillar-1: #1d4ed8;
+	--pillar-2: #be123c;
+	--pillar-3: #047857;
+	--pillar-4: #b45309;
+}
+
+.dark {
+	color-scheme: dark;
+	--app-background: #121417;
+	--app-foreground: #e7e5e4;
+	--pillar-1: #60a5fa;
+	--pillar-2: #fb7185;
+	--pillar-3: #34d399;
+	--pillar-4: #fbbf24;
+}
+
+.sacred-text {
+	font-family: 'Lora', serif;
+}
+
+.pillar-card {
+	border-left: 0.35rem solid var(--card-color);
+}
+
+.pillar-swatch {
+	background: var(--card-color);
+}
+
+.pillar-1 {
+	--card-color: var(--pillar-1);
+}
+
+.pillar-2 {
+	--card-color: var(--pillar-2);
+}
+
+.pillar-3 {
+	--card-color: var(--pillar-3);
+}
+
+.pillar-4 {
+	--card-color: var(--pillar-4);
+}
+
+.app-background {
+	background-color: var(--app-background);
+	color: var(--app-foreground);
+}
