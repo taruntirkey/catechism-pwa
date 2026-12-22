@@ -5,13 +5,46 @@
 	import Sun from 'lucide-svelte/icons/sun';
 	import Moon from 'lucide-svelte/icons/moon';
 	import BookA from 'lucide-svelte/icons/book-a';
+	import Download from 'lucide-svelte/icons/download';
+	import { onMount } from 'svelte';
 	import { catechismStore } from '../stores/catechism.svelte';
 
 	let { onBrowse, onBookmarks, onOpenGlossary }:
 		{ onBrowse: () => void; onBookmarks: () => void; onOpenGlossary: () => void } = $props();
 
 	let dark = $state(false);
+	let deferredPrompt = $state<any>(null);
+	let isInstalled = $state(false);
 	const sizes = ['sm', 'base', 'lg', 'xl'] as const;
+
+	onMount(() => {
+		isInstalled =
+			window.matchMedia('(display-mode: standalone)').matches ||
+			(navigator as any).standalone === true;
+
+		const handleBeforeInstallPrompt = (event: Event) => {
+			event.preventDefault();
+			deferredPrompt = event;
+		};
+		const handleAppInstalled = () => {
+			deferredPrompt = null;
+			isInstalled = true;
+		};
+
+		window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
+		window.addEventListener('appinstalled', handleAppInstalled);
+		return () => {
+			window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
+			window.removeEventListener('appinstalled', handleAppInstalled);
+		};
+	});
+
+	async function installApp() {
+		if (!deferredPrompt) return;
+		await deferredPrompt.prompt();
+		const choice = await deferredPrompt.userChoice;
+		if (choice?.outcome === 'accepted') deferredPrompt = null;
+	}
 
 	$effect(() => {
 		dark = document.documentElement.classList.contains('dark');
@@ -50,6 +83,18 @@
 				<BookA class="h-5 w-5" />
 				<span class="hidden md:inline">Abbreviations</span>
 			</button>
+			{#if !isInstalled && deferredPrompt}
+				<button
+					type="button"
+					class="flex min-h-9 items-center justify-center gap-1 rounded-md border border-amber-700/50 px-2 text-xs font-medium text-amber-800 hover:bg-amber-50 dark:text-amber-300 dark:hover:bg-amber-950"
+					onclick={installApp}
+					title="Install Catechism App for offline access"
+					aria-label="Install Catechism App"
+				>
+					<Download class="h-5 w-5" />
+					<span class="hidden sm:inline">Install</span>
+				</button>
+			{/if}
 			<button type="button" class="min-h-9 min-w-9 rounded-md p-1.5 sm:p-2 hover:bg-stone-200/70 dark:hover:bg-slate-700" onclick={toggleTheme} aria-label="Toggle light and dark theme">
 				{#if dark}<Sun class="h-5 w-5" />{:else}<Moon class="h-5 w-5" />{/if}
 			</button>
