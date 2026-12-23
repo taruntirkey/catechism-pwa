@@ -3,693 +3,630 @@
     "id": "st-clement-of-rome-ccc-1900",
     "father": "St. Clement of Rome",
     "era": "Apostolic",
-    "work": "CHAPTER TWO: THE HUMAN COMMUNITY",
-    "reference": "Cited in CCC 1900",
+    "work": "First Epistle to the Corinthians",
+    "reference": "Patristic Witness • CCC 1900",
     "text": "The duty of obedience requires all to give due honor to authority and to treat those who are charged to exercise it with respect, and, insofar as it is deserved, with gratitude and good-will.\nPope St. Clement of Rome provides the Church's most ancient prayer for political authorities: \"Grant to them, Lord, health, peace, concord, and stability, so that they may exercise without offense the sovereignty that you have given them. Master, heavenly King of the ages, you give glory, honor, and power over the things of earth to the sons of men. Direct, Lord, their counsel, following what is pleasing and acceptable in your sight, so that by exercising with devotion and in peace and gentleness the power that you have given to them, they may find favor with you.\"",
-    "citedInCcc": [
-      1900
-    ]
+    "citedInCcc": [1900]
   },
   {
     "id": "st-ignatius-of-antioch-ccc-496",
     "father": "St. Ignatius of Antioch",
     "era": "Apostolic",
-    "work": "CHAPTER TWO: I BELIEVE IN JESUS CHRIST, THE ONLY SON OF GOD",
-    "reference": "Cited in CCC 496",
+    "work": "Epistles of Ignatius",
+    "reference": "Patristic Witness • CCC 496",
     "text": "From the first formulations of her faith, the Church has confessed that Jesus was conceived solely by the power of the Holy Spirit in the womb of the Virgin Mary, affirming also the corporeal aspect of this event: Jesus was conceived \"by the Holy Spirit without human seed\". The Fathers see in the virginal conception the sign that it truly was the Son of God who came in a humanity like our own. Thus St. Ignatius of Antioch at the beginning of the second century says:\nYou are firmly convinced about our Lord, who is truly of the race of David according to the flesh, Son of God according to the will and power of God, truly born of a virgin,. . . he was truly nailed to a tree for us in his flesh under Pontius Pilate. . . he truly suffered, as he is also truly risen.",
-    "citedInCcc": [
-      496
-    ]
+    "citedInCcc": [496]
   },
   {
     "id": "st-ignatius-of-antioch-ccc-498",
     "father": "St. Ignatius of Antioch",
     "era": "Apostolic",
-    "work": "CHAPTER TWO: I BELIEVE IN JESUS CHRIST, THE ONLY SON OF GOD",
-    "reference": "Cited in CCC 498",
+    "work": "Epistles of Ignatius",
+    "reference": "Patristic Witness • CCC 498",
     "text": "People are sometimes troubled by the silence of St. Mark's Gospel and the New Testament Epistles about Jesus' virginal conception. Some might wonder if we were merely dealing with legends or theological constructs not claiming to be history. To this we must respond: Faith in the virginal conception of Jesus met with the lively opposition, mockery or incomprehension of non-believers, Jews and pagans alike; so it could hardly have been motivated by pagan mythology or by some adaptation to the ideas of the age. The meaning of this event is accessible only to faith, which understands in it the \"connection of these mysteries with one another\" in the totality of Christ's mysteries, from his Incarnation to his Passover. St. Ignatius of Antioch already bears witness to this connection: \"Mary's virginity and giving birth, and even the Lord's death escaped the notice of the prince of this world: these three mysteries worthy of proclamation were accomplished in God's silence.\"",
-    "citedInCcc": [
-      498
-    ]
+    "citedInCcc": [498]
+  },
+  {
+    "id": "anthology-ignatius-smyrnaeans",
+    "father": "St. Ignatius of Antioch",
+    "era": "Apostolic",
+    "work": "Letter to the Smyrnaeans",
+    "reference": "Smyrn. 8:1–2 • CCC 830, 886",
+    "text": "Wherever the bishop shall appear, there let the multitude also be; even as, wherever Jesus Christ is, there is the Catholic Church. It is not lawful without the bishop either to baptize or to celebrate a love-feast.",
+    "citedInCcc": [830, 886]
   },
   {
     "id": "st-ignatius-of-antioch-ccc-1549",
     "father": "St. Ignatius of Antioch",
     "era": "Apostolic",
-    "work": "CHAPTER THREE: THE SACRAMENTS AT THE SERVICE OF COMMUNION",
-    "reference": "Cited in CCC 1549",
-    "text": "Through the ordained ministry, especially that of bishops and priests, the presence of Christ as head of the Church is made visible in the midst of the community of believers. In the beautiful expression of St. Ignatius of Antioch, the bishop is : he is like the living image of God the Father.",
-    "citedInCcc": [
-      1549
-    ]
+    "work": "Epistles of Ignatius",
+    "reference": "Patristic Witness • CCC 1549",
+    "text": "Through the ordained ministry, especially that of bishops and priests, the presence of Christ as head of the Church is made visible in the midst of the community of believers. In the beautiful expression of St. Ignatius of Antioch, the bishop is: he is like the living image of God the Father.",
+    "citedInCcc": [1549]
   },
   {
     "id": "st-ignatius-of-antioch-ccc-1593",
     "father": "St. Ignatius of Antioch",
     "era": "Apostolic",
-    "work": "CHAPTER THREE: THE SACRAMENTS AT THE SERVICE OF COMMUNION",
-    "reference": "Cited in CCC 1593",
-    "text": "Since the beginning, the ordained ministry has been conferred and exercised in three degrees: that of bishops, that of presbyters, and that of deacons. The ministries conferred by ordination are irreplaceable for the organic structure of the Church: without the bishop, presbyters, and deacons, one cannot speak of the Church (cf. St. Ignatius of Antioch, . 3,1).",
-    "citedInCcc": [
-      1593
-    ]
+    "work": "Epistles of Ignatius",
+    "reference": "cf. St. Ignatius of Antioch, 3,1 • CCC 1593",
+    "text": "Since the beginning, the ordained ministry has been conferred and exercised in three degrees: that of bishops, that of presbyters, and that of deacons. The ministries conferred by ordination are irreplaceable for the organic structure of the Church: without the bishop, presbyters, and deacons, one cannot speak of the Church (cf. St. Ignatius of Antioch 3,1).",
+    "citedInCcc": [1593]
+  },
+  {
+    "id": "anthology-didache-eucharist",
+    "father": "The Didache",
+    "era": "Apostolic",
+    "work": "Teaching of the Twelve Apostles",
+    "reference": "Didache 9:1–4 • CCC 1331, 1403",
+    "text": "As this broken bread was scattered upon the mountains and being gathered together became one, so may Thy Church be gathered together from the ends of the earth into Thy Kingdom; for Thine is the glory and the power through Jesus Christ forever.",
+    "citedInCcc": [1331, 1403]
+  },
+  {
+    "id": "anthology-didache-two-ways",
+    "father": "The Didache",
+    "era": "Apostolic",
+    "work": "Teaching of the Twelve Apostles",
+    "reference": "Didache 1:1–2 • CCC 1696, 2196",
+    "text": "There are two ways, one of life and one of death, and there is a great difference between the two ways. The way of life is this: First, thou shalt love the God who made thee; second, thy neighbor as thyself; and all things whatsoever thou wouldst not have befall thyself, neither do thou to another.",
+    "citedInCcc": [1696, 2196]
   },
   {
     "id": "origen-ccc-137",
     "father": "Origen",
     "era": "Ante-Nicene",
-    "work": "CHAPTER TWO: GOD COMES TO MEET MAN",
-    "reference": "Cited in CCC 137",
-    "text": "Interpretation of the inspired Scripture must be attentive above all to what God wants to reveal through the sacred authors for our salvation. What comes from the Spirit is not fully \"understood except by the Spirit's action' (cf. Origen, . 4, 5: PG 12, 320).",
-    "citedInCcc": [
-      137
-    ]
+    "work": "Homilies & Commentaries",
+    "reference": "cf. Origen, 4, 5: PG 12, 320 • CCC 137",
+    "text": "Interpretation of the inspired Scripture must be attentive above all to what God wants to reveal through the sacred authors for our salvation. What comes from the Spirit is not fully \"understood except by the Spirit's action' (cf. Origen 4, 5: PG 12, 320).",
+    "citedInCcc": [137]
   },
   {
     "id": "st-cyprian-of-carthage-ccc-181",
     "father": "St. Cyprian of Carthage",
     "era": "Ante-Nicene",
-    "work": "CHAPTER THREE: MAN'S RESPONSE TO GOD",
-    "reference": "Cited in CCC 181",
-    "text": "\"Believing\" is an ecclesial act. The Church's faith precedes, engenders, supports and nourishes our faith. The Church is the mother of all believers. \"No one can have God as Father who does not have the Church as Mother\" (St. Cyprian, . 6: PL 4, 519).",
-    "citedInCcc": [
-      181
-    ]
+    "work": "On the Unity of the Catholic Church",
+    "reference": "PL 4, 519 • CCC 181",
+    "text": "\"Believing\" is an ecclesial act. The Church's faith precedes, engenders, supports and nourishes our faith. The Church is the mother of all believers. \"No one can have God as Father who does not have the Church as Mother\" (St. Cyprian 6: PL 4, 519).",
+    "citedInCcc": [181]
   },
   {
     "id": "st-cyprian-of-carthage-ccc-810",
     "father": "St. Cyprian of Carthage",
     "era": "Ante-Nicene",
-    "work": "CHAPTER THREE: I BELIEVE IN THE HOLY SPIRIT",
-    "reference": "Cited in CCC 810",
-    "text": "\"Hence the universal Church is seen to be 'a people brought into unity from the unity of the Father, the Son, and the Holy Spirit'\" ( 4 citing St. Cyprian, 23: PL 4, 553).",
-    "citedInCcc": [
-      810
-    ]
+    "work": "On the Unity of the Catholic Church",
+    "reference": "PL 4, 553 • CCC 810",
+    "text": "\"Hence the universal Church is seen to be 'a people brought into unity from the unity of the Father, the Son, and the Holy Spirit'\" (4 citing St. Cyprian, 23: PL 4, 553).",
+    "citedInCcc": [810]
   },
   {
     "id": "st-cyprian-of-carthage-ccc-1290",
     "father": "St. Cyprian of Carthage",
     "era": "Ante-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1290",
+    "work": "On the Unity of the Catholic Church",
+    "reference": "Patristic Witness • CCC 1290",
     "text": "In the first centuries Confirmation generally comprised one single celebration with Baptism, forming with it a \"double sacrament,\" according to the expression of St. Cyprian. Among other reasons, the multiplication of infant baptisms all through the year, the increase of rural parishes, and the growth of dioceses often prevented the bishop from being present at all baptismal celebrations. In the West the desire to reserve the completion of Baptism to the bishop caused the temporal separation of the two sacraments. The East has kept them united, so that Confirmation is conferred by the priest who baptizes. But he can do so only with the \"myron\" consecrated by a bishop.",
-    "citedInCcc": [
-      1290
-    ]
+    "citedInCcc": [1290]
   },
   {
     "id": "st-irenaeus-of-lyons-ccc-53",
     "father": "St. Irenaeus of Lyons",
     "era": "Ante-Nicene",
-    "work": "CHAPTER TWO: GOD COMES TO MEET MAN",
-    "reference": "Cited in CCC 53",
+    "work": "Against Heresies (Adversus Haereses)",
+    "reference": "Patristic Witness • CCC 53",
     "text": "The divine plan of Revelation is realized simultaneously \"by deeds and words which are intrinsically bound up with each other\" and shed light on each another. It involves a specific divine pedagogy: God communicates himself to man gradually. He prepares him to welcome by stages the supernatural Revelation that is to culminate in the person and mission of the incarnate Word, Jesus Christ.\nSt. Irenaeus of Lyons repeatedly speaks of this divine pedagogy using the image of God and man becoming accustomed to one another: The Word of God dwelt in man and became the Son of man in order to accustom man to perceive God and to accustom God to dwell in man, according to the Father's pleasure.",
-    "citedInCcc": [
-      53
-    ]
+    "citedInCcc": [53]
   },
   {
     "id": "st-irenaeus-of-lyons-ccc-172",
     "father": "St. Irenaeus of Lyons",
     "era": "Ante-Nicene",
-    "work": "CHAPTER THREE: MAN'S RESPONSE TO GOD",
-    "reference": "Cited in CCC 172",
+    "work": "Against Heresies (Adversus Haereses)",
+    "reference": "Patristic Witness • CCC 172",
     "text": "Through the centuries, in so many languages, cultures, peoples and nations, the Church has constantly confessed this one faith, received from the one Lord, transmitted by one Baptism, and grounded in the conviction that all people have only one God and Father. St. Irenaeus of Lyons, a witness of this faith, declared:",
-    "citedInCcc": [
-      172
-    ]
+    "citedInCcc": [172]
   },
   {
     "id": "st-irenaeus-of-lyons-ccc-494",
     "father": "St. Irenaeus of Lyons",
     "era": "Ante-Nicene",
-    "work": "CHAPTER TWO: I BELIEVE IN JESUS CHRIST, THE ONLY SON OF GOD",
-    "reference": "Cited in CCC 494",
+    "work": "Against Heresies (Adversus Haereses)",
+    "reference": "Patristic Witness • CCC 494",
     "text": "At the announcement that she would give birth to \"the Son of the Most High\" without knowing man, by the power of the Holy Spirit, Mary responded with the obedience of faith, certain that \"with God nothing will be impossible\": \"Behold, I am the handmaid of the Lord; let it be [done] to me according to your word.\" Thus, giving her consent to God's word, Mary becomes the mother of Jesus. Espousing the divine will for salvation wholeheartedly, without a single sin to restrain her, she gave herself entirely to the person and to the work of her Son; she did so in order to serve the mystery of redemption with him and dependent on him, by God's grace:\nAs St. Irenaeus says, \"Being obedient she became the cause of salvation for herself and for the whole human race.\" Hence not a few of the early Fathers gladly assert. . .: \"The knot of Eve's disobedience was untied by Mary's obedience: what the virgin Eve bound through her disbelief, Mary loosened by her faith.\" Comparing her with Eve, they call Mary \"the Mother of the living\" and frequently claim: \"Death through Eve, life through Mary.\"",
-    "citedInCcc": [
-      494
-    ]
+    "citedInCcc": [494]
+  },
+  {
+    "id": "anthology-justin-sunday-eucharist",
+    "father": "St. Justin Martyr",
+    "era": "Ante-Nicene",
+    "work": "First Apology",
+    "reference": "1 Apol. 67 • CCC 1345, 2174",
+    "text": "On the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits. Then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+    "citedInCcc": [1345, 2174]
   },
   {
     "id": "st-justin-martyr-ccc-1345",
     "father": "St. Justin Martyr",
     "era": "Ante-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1345",
+    "work": "First Apology",
+    "reference": "Patristic Witness • CCC 1345",
     "text": "As early as the second century we have the witness of St. Justin Martyr for the basic lines of the order of the Eucharistic celebration. They have stayed the same until our own day for all the great liturgical families. St. Justin wrote to the pagan emperor Antoninus Pius (138-161) around the year 155, explaining what Christians did:\nOn the day we call the day of the sun, all who dwell in the city or country gather in the same place.\nThe memoirs of the apostles and the writings of the prophets are read, as much as time permits.\nWhen the reader has finished, he who presides over those gathered admonishes and challenges them to imitate these beautiful things.\nThen we all rise together and offer prayers* for ourselves . . .and for all others, wherever they may be, so that we may be found righteous by our life and actions, and faithful to the commandments, so as to obtain eternal salvation.\nWhen the prayers are concluded we exchange the kiss.\nThen someone brings bread and a cup of water and wine mixed together to him who presides over the brethren.\nHe takes them and offers praise and glory to the Father of the universe, through the name of the Son and of the Holy Spirit and for a considerable time he gives thanks (in Greek: ) that we have been judged worthy of these gifts.\nWhen he has concluded the prayers and thanksgivings, all present give voice to an acclamation by saying: 'Amen.'\nWhen he who presides has given thanks and the people have responded, those whom we call deacons give to those present the \"eucharisted\" bread, wine and water and take them to those who are absent.",
-    "citedInCcc": [
-      1345
-    ]
+    "citedInCcc": [1345]
   },
   {
     "id": "tertullian-ccc-228",
     "father": "Tertullian",
     "era": "Ante-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 228",
-    "text": "\"Hear, O Israel, the LORD our God is one LORD. . .\" ( 6:4; 12:29). \"The supreme being must be unique, without equal. . . If God is not one, he is not God\" (Tertullian, ., 1, 3, 5: PL 2, 274).",
-    "citedInCcc": [
-      228
-    ]
+    "work": "Apologetic & Catechetical Works",
+    "reference": "Tertullian,, 1, 3, 5: PL 2, 274 • CCC 228",
+    "text": "\"Hear, O Israel, the LORD our God is one LORD. . .\" (6:4; 12:29). \"The supreme being must be unique, without equal. . . If God is not one, he is not God\" (Tertullian, ., 1, 3, 5: PL 2, 274).",
+    "citedInCcc": [228]
   },
   {
     "id": "tertullian-ccc-1015",
     "father": "Tertullian",
     "era": "Ante-Nicene",
-    "work": "CHAPTER THREE: I BELIEVE IN THE HOLY SPIRIT",
-    "reference": "Cited in CCC 1015",
-    "text": "\"The flesh is the hinge of salvation\" (Tertullian, . 8, 2:PL 2, 852). We believe in God who is creator of the flesh; we believe in the Word made flesh in order to redeem the flesh; we believe in the resurrection of the flesh, the fulfillment of both the creation and the redemption of the flesh.",
-    "citedInCcc": [
-      1015
-    ]
+    "work": "Apologetic & Catechetical Works",
+    "reference": "Tertullian, 8, 2:PL 2, 852 • CCC 1015",
+    "text": "\"The flesh is the hinge of salvation\" (Tertullian 8, 2:PL 2, 852). We believe in God who is creator of the flesh; we believe in the Word made flesh in order to redeem the flesh; we believe in the resurrection of the flesh, the fulfillment of both the creation and the redemption of the flesh.",
+    "citedInCcc": [1015]
   },
   {
     "id": "st-ambrose-of-milan-ccc-8",
     "father": "St. Ambrose of Milan",
     "era": "Nicene & Post-Nicene",
-    "work": "Prologue",
-    "reference": "Cited in CCC 8",
+    "work": "On the Sacraments & Mysteries",
+    "reference": "Patristic Witness • CCC 8",
     "text": "Periods of renewal in the Church are also intense moments of catechesis. In the great era of the Fathers of the Church, saintly bishops devoted an important part of their ministry to catechesis. St. Cyril of Jerusalem and St. John Chrysostom, St. Ambrose and St. Augustine, and many other Fathers wrote catechetical works that remain models for us.",
-    "citedInCcc": [
-      8
-    ]
+    "citedInCcc": [8]
   },
   {
     "id": "st-ambrose-of-milan-ccc-191",
     "father": "St. Ambrose of Milan",
     "era": "Nicene & Post-Nicene",
-    "work": "SECTION TWO: THE PROFESSION OF THE CHRISTIAN FAITH",
-    "reference": "Cited in CCC 191",
+    "work": "On the Sacraments & Mysteries",
+    "reference": "Patristic Witness • CCC 191",
     "text": "\"These three parts are distinct although connected with one another. According to a comparison often used by the Fathers, we call them . Indeed, just as in our bodily members there are certain articulations which distinguish and separate them, so too in this profession of faith, the name has justly and rightly been given to the truths we must believe particularly and distinctly.\" In accordance with an ancient tradition, already attested to by St. Ambrose, it is also customary to reckon the articles of the Creed as , thus symbolizing the fullness of the apostolic faith by the number of the apostles.",
-    "citedInCcc": [
-      191
-    ]
+    "citedInCcc": [191]
   },
   {
     "id": "st-ambrose-of-milan-ccc-1375",
     "father": "St. Ambrose of Milan",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1375",
+    "work": "On the Sacraments & Mysteries",
+    "reference": "Patristic Witness • CCC 1375",
     "text": "It is by the conversion of the bread and wine into Christ's body and blood that Christ becomes present in this sacrament. The Church Fathers strongly affirmed the faith of the Church in the efficacy of the Word of Christ and of the action of the Holy Spirit to bring about this conversion. Thus St. John Chrysostom declares:\nIt is not man that causes the things offered to become the Body and Blood of Christ, but he who was crucified for us, Christ himself. The priest, in the role of Christ, pronounces these words, but their power and grace are God's. This is my body, he says. This word transforms the things offered.\nAnd St. Ambrose says about this conversion:\nBe convinced that this is not what nature has formed, but what the blessing has consecrated. The power of the blessing prevails over that of nature, because by the blessing nature itself is changed. . . . Could not Christ's word, which can make from nothing what did not exist, change existing things into what they were not before? It is no less a feat to give things their original nature than to change their nature.",
-    "citedInCcc": [
-      1375
-    ]
+    "citedInCcc": [1375]
   },
   {
     "id": "st-ambrose-of-milan-ccc-1383",
     "father": "St. Ambrose of Milan",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1383",
+    "work": "On the Sacraments & Mysteries",
+    "reference": "Patristic Witness • CCC 1383",
     "text": ", around which the Church is gathered in the celebration of the Eucharist, represents the two aspects of the same mystery: the altar of the sacrifice and the table of the Lord. This is all the more so since the Christian altar is the symbol of Christ himself, present in the midst of the assembly of his faithful, both as the victim offered for our reconciliation and as food from heaven who is giving himself to us. \"For what is the altar of Christ if not the image of the Body of Christ?\" asks St. Ambrose. He says elsewhere, \"The altar represents the body [of Christ] and the Body of Christ is on the altar.\" The liturgy expresses this unity of sacrifice and communion in many prayers. Thus the Roman Church prays in its anaphora:\nWe entreat you, almighty God, that by the hands of your holy Angel this offering may be borne to your altar in heaven in the sight of your divine majesty, so that as we receive in communion at this altar the most holy Body and Blood of your Son, we may be filled with every heavenly blessing and grace.",
-    "citedInCcc": [
-      1383
-    ]
+    "citedInCcc": [1383]
   },
   {
     "id": "st-ambrose-of-milan-ccc-1429",
     "father": "St. Ambrose of Milan",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER TWO: THE SACRAMENTS OF HEALING",
-    "reference": "Cited in CCC 1429",
+    "work": "On the Sacraments & Mysteries",
+    "reference": "Patristic Witness • CCC 1429",
     "text": "St. Peter's conversion after he had denied his master three times bears witness to this. Jesus' look of infinite mercy drew tears of repentance from Peter and, after the Lord's resurrection, a threefold affirmation of love for him. The second conversion also has a dimension, as is clear in the Lord's call to a whole Church: \"Repent!\"\nSt. Ambrose says of the two conversions that, in the Church, \"there are water and tears: the water of Baptism and the tears of repentance.\"",
-    "citedInCcc": [
-      1429
-    ]
+    "citedInCcc": [1429]
+  },
+  {
+    "id": "anthology-athanasius-incarnation",
+    "father": "St. Athanasius",
+    "era": "Nicene & Post-Nicene",
+    "work": "On the Incarnation",
+    "reference": "De inc. 54:3 • CCC 460",
+    "text": "For the Son of God became man so that we might become God. He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality.",
+    "citedInCcc": [460]
   },
   {
     "id": "st-athanasius-ccc-1169",
     "father": "St. Athanasius",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER TWO: THE SACRAMENTAL CELEBRATION",
-    "reference": "Cited in CCC 1169",
+    "work": "On the Incarnation",
+    "reference": "Patristic Witness • CCC 1169",
     "text": "Therefore is not simply one feast among others, but the \"Feast of feasts,\" the \"Solemnity of solemnities,\" just as the Eucharist is the \"Sacrament of sacraments\" (the Great Sacrament). St. Athanasius calls Easter \"the Great Sunday\" and the Eastern Churches call Holy Week \"the Great Week.\" The mystery of the Resurrection, in which Christ crushed death, permeates with its powerful energy our old time, until all is subjected to him.",
-    "citedInCcc": [
-      1169
-    ]
+    "citedInCcc": [1169]
   },
   {
     "id": "st-augustine-of-hippo-ccc-8",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "Prologue",
-    "reference": "Cited in CCC 8",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 8",
     "text": "Periods of renewal in the Church are also intense moments of catechesis. In the great era of the Fathers of the Church, saintly bishops devoted an important part of their ministry to catechesis. St. Cyril of Jerusalem and St. John Chrysostom, St. Ambrose and St. Augustine, and many other Fathers wrote catechetical works that remain models for us.",
-    "citedInCcc": [
-      8
-    ]
+    "citedInCcc": [8]
+  },
+  {
+    "id": "anthology-augustine-late-loved",
+    "father": "St. Augustine of Hippo",
+    "era": "Nicene & Post-Nicene",
+    "work": "Confessions",
+    "reference": "Conf. 10, 27, 38 • CCC 27, 1723",
+    "text": "Late have I loved Thee, O Beauty so ancient and so new; late have I loved Thee! And behold, Thou wert within, and I abroad, and there I searched for Thee. Thou calledst, and shoutedst, and burstest my deafness.",
+    "citedInCcc": [27, 1723]
+  },
+  {
+    "id": "anthology-augustine-restless-heart",
+    "father": "St. Augustine of Hippo",
+    "era": "Nicene & Post-Nicene",
+    "work": "Confessions",
+    "reference": "Conf. 1, 1, 1 • CCC 30",
+    "text": "Great art Thou, O Lord, and greatly to be praised; great is Thy power, and Thy wisdom is infinite. Thou awakest us to delight in Thy praise; for Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+    "citedInCcc": [30]
   },
   {
     "id": "st-augustine-of-hippo-ccc-32",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: MAN'S CAPACITY FOR GOD",
-    "reference": "Cited in CCC 32",
-    "text": "The : starting from movement, becoming, contingency, and the world's order and beauty, one can come to a knowledge of God as the origin and the end of the universe.\nAs St. Paul says of the Gentiles: For what can be known about God is plain to them, because God has shown it to them. Ever since the creation of the world his invisible nature, namely, his eternal power and deity, has been clearly perceived in the things that have been made.\nAnd St. Augustine issues this challenge: Question the beauty of the earth, question the beauty of the sea, question the beauty of the air distending and diffusing itself, question the beauty of the sky. . . question all these realities. All respond: \"See, we are beautiful.\" Their beauty is a profession [confessio]. These beauties are subject to change. Who made them if not the Beautiful One [Pulcher] who is not subject to change?",
-    "citedInCcc": [
-      32
-    ]
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 32",
+    "text": "The: starting from movement, becoming, contingency, and the world's order and beauty, one can come to a knowledge of God as the origin and the end of the universe.\nAs St. Paul says of the Gentiles: For what can be known about God is plain to them, because God has shown it to them. Ever since the creation of the world his invisible nature, namely, his eternal power and deity, has been clearly perceived in the things that have been made.\nAnd St. Augustine issues this challenge: Question the beauty of the earth, question the beauty of the sea, question the beauty of the air distending and diffusing itself, question the beauty of the sky. . . question all these realities. All respond: \"See, we are beautiful.\" Their beauty is a profession [confessio]. These beauties are subject to change. Who made them if not the Beautiful One [Pulcher] who is not subject to change?",
+    "citedInCcc": [32]
   },
   {
     "id": "st-augustine-of-hippo-ccc-45",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: MAN'S CAPACITY FOR GOD",
-    "reference": "Cited in CCC 45",
-    "text": "Man is made to live in communion with God in whom he finds happiness: When I am completely united to you, there will be no more sorrow or trials; entirely full of you, my life will be complete (St. Augustine, . 10, 28, 39: PL 32, 795}.",
-    "citedInCcc": [
-      45
-    ]
+    "work": "Confessions & Theological Works",
+    "reference": "PL 32, 795 • CCC 45",
+    "text": "Man is made to live in communion with God in whom he finds happiness: When I am completely united to you, there will be no more sorrow or trials; entirely full of you, my life will be complete (St. Augustine 10, 28, 39: PL 32, 795}.",
+    "citedInCcc": [45]
   },
   {
     "id": "st-augustine-of-hippo-ccc-158",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: MAN'S RESPONSE TO GOD",
-    "reference": "Cited in CCC 158",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 158",
     "text": "\"Faith \": it is intrinsic to faith that a believer desires to know better the One in whom he has put his faith, and to understand better what He has revealed; a more penetrating knowledge will in turn call forth a greater faith, increasingly set afire by love. The grace of faith opens \"the eyes of your hearts\" to a lively understanding of the contents of Revelation: that is, of the totality of God's plan and the mysteries of faith, of their connection with each other and with Christ, the center of the revealed mystery. \"The same Holy Spirit constantly perfects faith by his gifts, so that Revelation may be more and more profoundly understood.\" In the words of St. Augustine, \"I believe, in order to understand; and I understand, the better to believe.\"",
-    "citedInCcc": [
-      158
-    ]
+    "citedInCcc": [158]
   },
   {
     "id": "st-augustine-of-hippo-ccc-230",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 230",
+    "work": "Confessions & Theological Works",
+    "reference": "PL 38, 360 • CCC 230",
     "text": "Even when he reveals himself, God remains a mystery beyond words: \"If you understood him, it would not be God\" (St. Augustine, Sermo 52, 6, 16: PL 38, 360 and 117, 3, 5: PL 38, 663).",
-    "citedInCcc": [
-      230
-    ]
+    "citedInCcc": [230]
   },
   {
     "id": "st-augustine-of-hippo-ccc-264",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 264",
-    "text": "\"The Holy Spirit proceeds from the Father as the first principle and, by the eternal gift of this to the Son, from the communion of both the Father and the Son\" (St. Augustine, . 15, 26, 47: PL 42, 1095).",
-    "citedInCcc": [
-      264
-    ]
+    "work": "Confessions & Theological Works",
+    "reference": "PL 42, 1095 • CCC 264",
+    "text": "\"The Holy Spirit proceeds from the Father as the first principle and, by the eternal gift of this to the Son, from the communion of both the Father and the Son\" (St. Augustine 15, 26, 47: PL 42, 1095).",
+    "citedInCcc": [264]
   },
   {
     "id": "st-augustine-of-hippo-ccc-300",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 300",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 300",
     "text": "God is infinitely greater than all his works: \"You have set your glory above the heavens.\" Indeed, God's \"greatness is unsearchable\". But because he is the free and sovereign Creator, the first cause of all that exists, God is present to his creatures' inmost being: \"In him we live and move and have our being.\" In the words of St. Augustine, God is \"higher than my highest and more inward than my innermost self\".",
-    "citedInCcc": [
-      300
-    ]
+    "citedInCcc": [300]
   },
   {
     "id": "st-augustine-of-hippo-ccc-329",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 329",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 329",
     "text": "St. Augustine says: \"'Angel' is the name of their office, not of their nature. If you seek the name of their nature, it is 'spirit'; if you seek the name of their office, it is 'angel': from what they are, 'spirit', from what they do, 'angel.'\" With their whole beings the angels are and messengers of God. Because they \"always behold the face of my Father who is in heaven\" they are the \"mighty ones who do his word, hearkening to the voice of his word\".",
-    "citedInCcc": [
-      329
-    ]
+    "citedInCcc": [329]
   },
   {
     "id": "st-augustine-of-hippo-ccc-385",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 385",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 385",
     "text": "God is infinitely good and all his works are good. Yet no one can escape the experience of suffering or the evils in nature which seem to be linked to the limitations proper to creatures: and above all to the question of moral evil. Where does evil come from? \"I sought whence evil comes and there was no solution\", said St. Augustine, and his own painful quest would only be resolved by his conversion to the living God. For \"the mystery of lawlessness\" is clarified only in the light of the \"mystery of our religion\". The revelation of divine love in Christ manifested at the same time the extent of evil and the superabundance of grace. We must therefore approach the question of the origin of evil by fixing the eyes of our faith on him who alone is its conqueror.",
-    "citedInCcc": [
-      385
-    ]
+    "citedInCcc": [385]
   },
   {
     "id": "st-augustine-of-hippo-ccc-406",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 406",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 406",
     "text": "The Church's teaching on the transmission of original sin was articulated more precisely in the fifth century, especially under the impulse of St. Augustine's reflections against Pelagianism, and in the sixteenth century, in opposition to the Protestant Reformation. Pelagius held that man could, by the natural power of free will and without the necessary help of God's grace, lead a morally good life; he thus reduced the influence of Adam's fault to bad example. The first Protestant reformers, on the contrary, taught that original sin has radically perverted man and destroyed his freedom; they identified the sin inherited by each man with the tendency to evil (concupiscentia), which would be insurmountable. The Church pronounced on the meaning of the data of Revelation on original sin especially at the second Council of Orange (529) and at the Council of Trent (1546).",
-    "citedInCcc": [
-      406
-    ]
+    "citedInCcc": [406]
   },
   {
     "id": "st-augustine-of-hippo-ccc-510",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER TWO: I BELIEVE IN JESUS CHRIST, THE ONLY SON OF GOD",
-    "reference": "Cited in CCC 510",
-    "text": "Mary \"remained a virgin in conceiving her Son, a virgin in giving birth to him, a virgin in carrying him, a virgin in nursing him at her breast, always a virgin\" (St. Augustine, . 186, 1: PL 38, 999): with her whole being she is \"the handmaid of the Lord\" ( 1:38).",
-    "citedInCcc": [
-      510
-    ]
+    "work": "Confessions & Theological Works",
+    "reference": "PL 38, 999 • CCC 510",
+    "text": "Mary \"remained a virgin in conceiving her Son, a virgin in giving birth to him, a virgin in carrying him, a virgin in nursing him at her breast, always a virgin\" (St. Augustine 186, 1: PL 38, 999): with her whole being she is \"the handmaid of the Lord\" (1:38).",
+    "citedInCcc": [510]
   },
   {
     "id": "st-augustine-of-hippo-ccc-695",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: I BELIEVE IN THE HOLY SPIRIT",
-    "reference": "Cited in CCC 695",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 695",
     "text": ". The symbolism of anointing with oil also signifies the Holy Spirit, to the point of becoming a synonym for the Holy Spirit. In Christian initiation, anointing is the sacramental sign of Confirmation, called \"chrismation\" in the Churches of the East. Its full force can be grasped only in relation to the primary anointing accomplished by the Holy Spirit, that of Jesus. Christ (in Hebrew \" \") means the one \"anointed\" by God's Spirit. There were several anointed ones of the Lord in the Old Covenant, pre-eminently King David. But Jesus is God's Anointed in a unique way: the humanity the Son assumed was entirely anointed by the Holy Spirit. The Holy Spirit established him as \"Christ.\" The Virgin Mary conceived Christ by the Holy Spirit who, through the angel, proclaimed him the Christ at his birth, and prompted Simeon to come to the temple to see the Christ of the Lord. The Spirit filled Christ and the power of the Spirit went out from him in his acts of healing and of saving. Finally, it was the Spirit who raised Jesus from the dead. Now, fully established as \"Christ\" in his humanity victorious over death, Jesus pours out the Holy Spirit abundantly until \"the saints\" constitute - in their union with the humanity of the Son of God - that perfect man \"to the measure of the stature of the fullness of Christ\": \"the whole Christ,\" in St. Augustine's expression.",
-    "citedInCcc": [
-      695
-    ]
+    "citedInCcc": [695]
   },
   {
     "id": "st-augustine-of-hippo-ccc-1228",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1228",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 1228",
     "text": "Hence Baptism is a bath of water in which the \"imperishable seed\" of the Word of God produces its life-giving effect. St. Augustine says of Baptism: \"The word is brought to the material element, and it becomes a sacrament.\"",
-    "citedInCcc": [
-      1228
-    ]
+    "citedInCcc": [1228]
   },
   {
     "id": "st-augustine-of-hippo-ccc-1372",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1372",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 1372",
     "text": "St. Augustine admirably summed up this doctrine that moves us to an ever more complete participation in our Redeemer's sacrifice which we celebrate in the Eucharist:\nThis wholly redeemed city, the assembly and society of the saints, is offered to God as a universal sacrifice by the high priest who in the form of a slave went so far as to offer himself for us in his Passion, to make us the Body of so great a head. . . . Such is the sacrifice of Christians: \"we who are many are one Body in Christ\" The Church continues to reproduce this sacrifice in the sacrament of the altar so well-known to believers wherein it is evident to them that in what she offers she herself is offered.",
-    "citedInCcc": [
-      1372
-    ]
+    "citedInCcc": [1372]
   },
   {
     "id": "st-augustine-of-hippo-ccc-1398",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1398",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 1398",
     "text": ". Before the greatness of this mystery St. Augustine exclaims, The more painful the experience of the divisions in the Church which break the common participation in the table of the Lord, the more urgent are our prayers to the Lord that the time of complete unity among all who believe in him may return.",
-    "citedInCcc": [
-      1398
-    ]
+    "citedInCcc": [1398]
   },
   {
     "id": "st-augustine-of-hippo-ccc-1584",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: THE SACRAMENTS AT THE SERVICE OF COMMUNION",
-    "reference": "Cited in CCC 1584",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 1584",
     "text": "Since it is ultimately Christ who acts and effects salvation through the ordained minister, the unworthiness of the latter does not prevent Christ from acting. St. Augustine states this forcefully:\nAs for the proud minister, he is to be ranked with the devil. Christ's gift is not thereby profaned: what flows through him keeps its purity, and what passes through him remains dear and reaches the fertile earth. . . . The spiritual power of the sacrament is indeed comparable to light: those to be enlightened receive it in its purity, and if it should pass through defiled beings, it is not itself defiled.",
-    "citedInCcc": [
-      1584
-    ]
+    "citedInCcc": [1584]
   },
   {
     "id": "st-augustine-of-hippo-ccc-1871",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE DIGNITY OF THE HUMAN PERSON",
-    "reference": "Cited in CCC 1871",
+    "work": "Confessions & Theological Works",
+    "reference": "PL 42, 418 • CCC 1871",
     "text": "Sin is an utterance, a deed, or a desire contrary to the eternal law (St. Augustine, 22:PL 42, 418). It is an offense against God. It rises up against God in a disobedience contrary to the obedience of Christ.",
-    "citedInCcc": [
-      1871
-    ]
+    "citedInCcc": [1871]
   },
   {
     "id": "st-augustine-of-hippo-ccc-1994",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: GOD'S SALVATION: LAW AND GRACE",
-    "reference": "Cited in CCC 1994",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 1994",
     "text": "Justification is the made manifest in Christ Jesus and granted by the Holy Spirit. It is the opinion of St. Augustine that \"the justification of the wicked is a greater work than the creation of heaven and earth,\" because \"heaven and earth will pass away but the salvation and justification of the elect . . . will not pass away.\" He holds also that the justification of sinners surpasses the creation of the angels in justice, in that it bears witness to a greater mercy.",
-    "citedInCcc": [
-      1994
-    ]
+    "citedInCcc": [1994]
   },
   {
     "id": "st-augustine-of-hippo-ccc-2065",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "SECTION TWO: THE TEN COMMANDMENTS",
-    "reference": "Cited in CCC 2065",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 2065",
     "text": "Ever since St. Augustine, the Ten Commandments have occupied a predominant place in the catechesis of baptismal candidates and the faithful. In the fifteenth century, the custom arose of expressing the commandments of the Decalogue in rhymed formulae, easy to memorize and in positive form. They are still in use today. The catechisms of the Church have often expounded Christian morality by following the order of the Ten Commandments.",
-    "citedInCcc": [
-      2065
-    ]
+    "citedInCcc": [2065]
   },
   {
     "id": "st-augustine-of-hippo-ccc-2066",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "SECTION TWO: THE TEN COMMANDMENTS",
-    "reference": "Cited in CCC 2066",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 2066",
     "text": "The division and numbering of the Commandments have varied in the course of history. The present catechism follows the division of the Commandments established by St. Augustine, which has become traditional in the Catholic Church. It is also that of the Lutheran confessions. The Greek Fathers worked out a slightly different division, which is found in the Orthodox Churches and Reformed communities.",
-    "citedInCcc": [
-      2066
-    ]
+    "citedInCcc": [2066]
   },
   {
     "id": "st-augustine-of-hippo-ccc-2539",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "SECTION TWO: THE TEN COMMANDMENTS",
-    "reference": "Cited in CCC 2539",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 2539",
     "text": "Envy is a capital sin. It refers to the sadness at the sight of another's goods and the immoderate desire to acquire them for oneself, even unjustly. When it wishes grave harm to a neighbor it is a mortal sin:\nSt. Augustine saw envy as \" diabolical sin.\" \"From envy are born hatred, detraction, calumny, joy caused by the misfortune of a neighbor, and displeasure caused by his prosperity.\"",
-    "citedInCcc": [
-      2539
-    ]
+    "citedInCcc": [2539]
   },
   {
     "id": "st-augustine-of-hippo-ccc-2616",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE REVELATION OF PRAYER",
-    "reference": "Cited in CCC 2616",
-    "text": "Prayer to Jesus is answered by him already during his ministry, through signs that anticipate the power of his death and Resurrection: Jesus hears the prayer of faith, expressed in words (the leper, Jairus, the Canaanite woman, the good thief) or in silence (the bearers of the paralytic, the woman with a hemorrhage who touches his clothes, the tears and ointment of the sinful woman). The urgent request of the blind men, \"Have mercy on us, Son of David\" or \"Jesus, Son of David, have mercy on me!\" has-been renewed in the traditional prayer to Jesus known as the : \"Lord Jesus Christ, Son of God, have mercy on me, a sinner!\" Healing infirmities or forgiving sins, Jesus always responds to a prayer offered in faith: \"Your faith has made you well; go in peace.\"\nSt. Augustine wonderfully summarizes the three dimensions of Jesus' prayer: \"He prays for us as our priest, prays in us as our Head, and is prayed to by us as our God. Therefore let us acknowledge our voice in him and his in us.\"",
-    "citedInCcc": [
-      2616
-    ]
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 2616",
+    "text": "Prayer to Jesus is answered by him already during his ministry, through signs that anticipate the power of his death and Resurrection: Jesus hears the prayer of faith, expressed in words (the leper, Jairus, the Canaanite woman, the good thief) or in silence (the bearers of the paralytic, the woman with a hemorrhage who touches his clothes, the tears and ointment of the sinful woman). The urgent request of the blind men, \"Have mercy on us, Son of David\" or \"Jesus, Son of David, have mercy on me!\" has-been renewed in the traditional prayer to Jesus known as the: \"Lord Jesus Christ, Son of God, have mercy on me, a sinner!\" Healing infirmities or forgiving sins, Jesus always responds to a prayer offered in faith: \"Your faith has made you well; go in peace.\"\nSt. Augustine wonderfully summarizes the three dimensions of Jesus' prayer: \"He prays for us as our priest, prays in us as our Head, and is prayed to by us as our God. Therefore let us acknowledge our voice in him and his in us.\"",
+    "citedInCcc": [2616]
   },
   {
     "id": "st-augustine-of-hippo-ccc-2762",
     "father": "St. Augustine of Hippo",
     "era": "Nicene & Post-Nicene",
-    "work": "SECTION TWO: THE LORD'S PRAYER: \"OUR FATHER!\"",
-    "reference": "Cited in CCC 2762",
+    "work": "Confessions & Theological Works",
+    "reference": "Patristic Witness • CCC 2762",
     "text": "After showing how the psalms are the principal food of Christian prayer and flow together in the petitions of the Our Father, St. Augustine concludes:\nRun through all the words of the holy prayers [in Scripture], and I do not think that you will find anything in them that is not contained and included in the Lord's Prayer.",
-    "citedInCcc": [
-      2762
-    ]
+    "citedInCcc": [2762]
   },
   {
     "id": "st-cyril-of-alexandria-ccc-466",
     "father": "St. Cyril of Alexandria",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER TWO: I BELIEVE IN JESUS CHRIST, THE ONLY SON OF GOD",
-    "reference": "Cited in CCC 466",
+    "work": "Christological Treatises",
+    "reference": "Patristic Witness • CCC 466",
     "text": "The Nestorian heresy regarded Christ as a human person joined to the divine person of God's Son. Opposing this heresy, St. Cyril of Alexandria and the third ecumenical council, at Ephesus in 431, confessed \"that the Word, uniting to himself in his person the flesh animated by a rational soul, became man.\" Christ's humanity has no other subject than the divine person of the Son of God, who assumed it and made it his own, from his conception. For this reason the Council of Ephesus proclaimed in 431 that Mary truly became the Mother of God by the human conception of the Son of God in her womb: \"Mother of God, not that the nature of the Word or his divinity received the beginning of its existence from the holy Virgin, but that, since the holy body, animated by a rational soul, which the Word of God united to himself according to the hypostasis, was born from her, the Word is said to be born according to the flesh.\"",
-    "citedInCcc": [
-      466
-    ]
+    "citedInCcc": [466]
   },
   {
     "id": "st-cyril-of-jerusalem-ccc-8",
     "father": "St. Cyril of Jerusalem",
     "era": "Nicene & Post-Nicene",
-    "work": "Prologue",
-    "reference": "Cited in CCC 8",
+    "work": "Catechetical Lectures",
+    "reference": "Patristic Witness • CCC 8",
     "text": "Periods of renewal in the Church are also intense moments of catechesis. In the great era of the Fathers of the Church, saintly bishops devoted an important part of their ministry to catechesis. St. Cyril of Jerusalem and St. John Chrysostom, St. Ambrose and St. Augustine, and many other Fathers wrote catechetical works that remain models for us.",
-    "citedInCcc": [
-      8
-    ]
+    "citedInCcc": [8]
   },
   {
     "id": "st-gregory-of-nazianzus-ccc-256",
     "father": "St. Gregory of Nazianzus",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 256",
+    "work": "Theological Orations",
+    "reference": "Patristic Witness • CCC 256",
     "text": "St. Gregory of Nazianzus, also called \"the Theologian\", entrusts this summary of Trinitarian faith to the catechumens of Constantinople:\nAbove all guard for me this great deposit of faith for which I live and fight, which I want to take with me as a companion, and which makes me bear all evils and despise all pleasures: I mean the profession of faith in the Father and the Son and the Holy Spirit. I entrust it to you today. By it I am soon going to plunge you into water and raise you up from it. I give it to you as the companion and patron of your whole life. I give you but one divinity and power, existing one in three, and containing the three in a distinct way. Divinity without disparity of substance or nature, without superior degree that raises up or inferior degree that casts down. . . the infinite co-naturality of three infinites. Each person considered in himself is entirely God. . . the three considered together. . . I have not even begun to think of unity when the Trinity bathes me in its splendor. I have not even begun to think of the Trinity when unity grasps me. . .",
-    "citedInCcc": [
-      256
-    ]
+    "citedInCcc": [256]
   },
   {
     "id": "st-gregory-of-nazianzus-ccc-684",
     "father": "St. Gregory of Nazianzus",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: I BELIEVE IN THE HOLY SPIRIT",
-    "reference": "Cited in CCC 684",
+    "work": "Theological Orations",
+    "reference": "Patristic Witness • CCC 684",
     "text": "Through his grace, the Holy Spirit is the first to awaken faith in us and to communicate to us the new life, which is to \"know the Father and the one whom he has sent, Jesus Christ.\" But the Spirit is the last of the persons of the Holy Trinity to be revealed. St. Gregory of Nazianzus, the Theologian, explains this progression in terms of the pedagogy of divine \"condescension\":\nThe Old Testament proclaimed the Father clearly, but the Son more obscurely. The New Testament revealed the Son and gave us a glimpse of the divinity of the Spirit. Now the Spirit dwells among us and grants us a clearer vision of himself. It was not prudent, when the divinity of the Father had not yet been confessed, to proclaim the Son openly and, when the divinity of the Son was not yet admitted, to add the Holy Spirit as an extra burden, to speak somewhat daringly. . . . By advancing and progressing \"from glory to glory,\" the light of the Trinity will shine in ever more brilliant rays.",
-    "citedInCcc": [
-      684
-    ]
+    "citedInCcc": [684]
   },
   {
     "id": "st-gregory-of-nazianzus-ccc-1589",
     "father": "St. Gregory of Nazianzus",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: THE SACRAMENTS AT THE SERVICE OF COMMUNION",
-    "reference": "Cited in CCC 1589",
+    "work": "Theological Orations",
+    "reference": "Patristic Witness • CCC 1589",
     "text": "Before the grandeur of the priestly grace and office, the holy doctors felt an urgent call to conversion in order to conform their whole lives to him whose sacrament had made them ministers. Thus St. Gregory of Nazianzus, as a very young priest, exclaimed:\nWe must begin by purifying ourselves before purifying others; we must be instructed to be able to instruct, become light to illuminate, draw close to God to bring him close to others, be sanctified to sanctify, lead by the hand and counsel prudently. I know whose ministers we are, where we find ourselves and to where we strive. I know God's greatness and man's weakness, but also his potential. [Who then is the priest? He is] the defender of truth, who stands with angels, gives glory with archangels, causes sacrifices to rise to the altar on high, shares Christ's priesthood, refashions creation, restores it in God's image, recreates it for the world on high and, even greater, is divinized and divinizes. And the holy Cure of Ars: \"The priest continues the work of redemption on earth. . . . If we really understood the priest on earth, we would die not of fright but of love. . . . The Priesthood is the love of the heart of Jesus.\"",
-    "citedInCcc": [
-      1589
-    ]
+    "citedInCcc": [1589]
   },
   {
     "id": "st-gregory-of-nyssa-ccc-2028",
     "father": "St. Gregory of Nyssa",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: GOD'S SALVATION: LAW AND GRACE",
-    "reference": "Cited in CCC 2028",
-    "text": "\"All Christians . . . are called to the fullness of Christian life and to the perfection of charity\" ( 40 § 2). \"Christian perfection has but one limit, that of having none\" (St. Gregory of Nyssa, Mos.:PG 44, 300D).",
-    "citedInCcc": [
-      2028
-    ]
+    "work": "Great Catechetical Oration",
+    "reference": "St. Gregory of Nyssa, Mos.:PG 44, 300D • CCC 2028",
+    "text": "\"All Christians . . . are called to the fullness of Christian life and to the perfection of charity\" (40 § 2). \"Christian perfection has but one limit, that of having none\" (St. Gregory of Nyssa, Mos.:PG 44, 300D).",
+    "citedInCcc": [2028]
   },
   {
     "id": "st-gregory-the-great-ccc-1866",
     "father": "St. Gregory the Great",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE DIGNITY OF THE HUMAN PERSON",
-    "reference": "Cited in CCC 1866",
+    "work": "Moralia in Job & Pastoral Rule",
+    "reference": "Patristic Witness • CCC 1866",
     "text": "Vices can be classified according to the virtues they oppose, or also be linked to the which Christian experience has distinguished, following St. John Cassian and St. Gregory the Great. They are called \"capital\" because they engender other sins, other vices. They are pride, avarice, envy, wrath, lust, gluttony, and sloth or acedia.",
-    "citedInCcc": [
-      1866
-    ]
+    "citedInCcc": [1866]
   },
   {
     "id": "st-john-chrysostom-ccc-8",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "Prologue",
-    "reference": "Cited in CCC 8",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 8",
     "text": "Periods of renewal in the Church are also intense moments of catechesis. In the great era of the Fathers of the Church, saintly bishops devoted an important part of their ministry to catechesis. St. Cyril of Jerusalem and St. John Chrysostom, St. Ambrose and St. Augustine, and many other Fathers wrote catechetical works that remain models for us.",
-    "citedInCcc": [
-      8
-    ]
+    "citedInCcc": [8]
   },
   {
     "id": "st-john-chrysostom-ccc-469",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER TWO: I BELIEVE IN JESUS CHRIST, THE ONLY SON OF GOD",
-    "reference": "Cited in CCC 469",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 469",
     "text": "The Church thus confesses that Jesus is inseparably true God and true man. He is truly the Son of God who, without ceasing to be God and Lord, became a man and our brother:\n\"What he was, he remained and what he was not, he assumed\", sings the Roman Liturgy. And the liturgy of St. John Chrysostom proclaims and sings: \"O only-begotten Son and Word of God, immortal being, you who deigned for our salvation to become incarnate of the holy Mother of God and ever-virgin Mary, you who without change became man and were crucified, O Christ our God, you who by your death have crushed death, you who are one of the Holy Trinity, glorified with the Father and the Holy Spirit, save us!\"",
-    "citedInCcc": [
-      469
-    ]
+    "citedInCcc": [469]
   },
   {
     "id": "st-john-chrysostom-ccc-718",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: I BELIEVE IN THE HOLY SPIRIT",
-    "reference": "Cited in CCC 718",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 718",
     "text": "John is \"Elijah [who] must come.\" The fire of the Spirit dwells in him and makes him the forerunner of the coming Lord. In John, the precursor, the Holy Spirit completes the work of \"[making] ready a people prepared for the Lord.\"",
-    "citedInCcc": [
-      718
-    ]
+    "citedInCcc": [718]
   },
   {
     "id": "st-john-chrysostom-ccc-719",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER THREE: I BELIEVE IN THE HOLY SPIRIT",
-    "reference": "Cited in CCC 719",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 719",
     "text": "John the Baptist is \"more than a prophet.\" In him, the Holy Spirit concludes his speaking through the prophets. John completes the cycle of prophets begun by Elijah. He proclaims the imminence of the consolation of Israel; he is the \"voice\" of the Consoler who is coming. As the Spirit of truth will also do, John \"came to bear witness to the light.\" In John's sight, the Spirit thus brings to completion the careful search of the prophets and fulfills the longing of the angels. \"He on whom you see the Spirit descend and remain, this is he who baptizes with the Holy Spirit. And I have seen and have borne witness that this is the Son of God. . . . Behold, the Lamb of God.\"",
-    "citedInCcc": [
-      719
-    ]
+    "citedInCcc": [719]
   },
   {
     "id": "st-john-chrysostom-ccc-1375",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1375",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 1375",
     "text": "It is by the conversion of the bread and wine into Christ's body and blood that Christ becomes present in this sacrament. The Church Fathers strongly affirmed the faith of the Church in the efficacy of the Word of Christ and of the action of the Holy Spirit to bring about this conversion. Thus St. John Chrysostom declares:\nIt is not man that causes the things offered to become the Body and Blood of Christ, but he who was crucified for us, Christ himself. The priest, in the role of Christ, pronounces these words, but their power and grace are God's. This is my body, he says. This word transforms the things offered.\nAnd St. Ambrose says about this conversion:\nBe convinced that this is not what nature has formed, but what the blessing has consecrated. The power of the blessing prevails over that of nature, because by the blessing nature itself is changed. . . . Could not Christ's word, which can make from nothing what did not exist, change existing things into what they were not before? It is no less a feat to give things their original nature than to change their nature.",
-    "citedInCcc": [
-      1375
-    ]
+    "citedInCcc": [1375]
   },
   {
     "id": "st-john-chrysostom-ccc-1386",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE SACRAMENTS OF CHRISTIAN INITIATION",
-    "reference": "Cited in CCC 1386",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 1386",
     "text": "Before so great a sacrament, the faithful can only echo humbly and with ardent faith the words of the Centurion: (\"Lord, I am not worthy that you should enter under my roof, but only say the word and my soul will be healed.\"). And in the Divine Liturgy of St. John Chrysostom the faithful pray in the same spirit:\nO Son of God, bring me into communion today with your mystical supper. I shall not tell your enemies the secret, nor kiss you with Judas' kiss. But like the good thief I cry, \"Jesus, remember me when you come into your kingdom.\"",
-    "citedInCcc": [
-      1386
-    ]
+    "citedInCcc": [1386]
   },
   {
     "id": "st-john-chrysostom-ccc-2362",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "SECTION TWO: THE TEN COMMANDMENTS",
-    "reference": "Cited in CCC 2362",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 2362",
     "text": "\"The acts in marriage by which the intimate and chaste union of the spouses takes place are noble and honorable; the truly human performance of these acts fosters the self-giving they signify and enriches the spouses in joy and gratitude.\" Sexuality is a source of joy and pleasure:\nThe Creator himself . . . established that in the [generative] function, spouses should experience pleasure and enjoyment of body and spirit. Therefore, the spouses do nothing evil in seeking this pleasure and enjoyment. They accept what the Creator has intended for them. At the same time, spouses should know how to keep themselves within the limits of just moderation.",
-    "citedInCcc": [
-      2362
-    ]
+    "citedInCcc": [2362]
   },
   {
     "id": "st-john-chrysostom-ccc-2365",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "SECTION TWO: THE TEN COMMANDMENTS",
-    "reference": "Cited in CCC 2365",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 2365",
     "text": "Fidelity expresses constancy in keeping one's given word. God is faithful. The Sacrament of Matrimony enables man and woman to enter into Christ's fidelity for his Church. Through conjugal chastity, they bear witness to this mystery before the world.\nSt. John Chrysostom suggests that young husbands should say to their wives: I have taken you in my arms, and I love you, and I prefer you to my life itself. For the present life is nothing, and my most ardent dream is to spend it with you in such a way that we may be assured of not being separated in the life reserved for us. . . . I place your love above all things, and nothing would be more bitter or painful to me than to be of a different mind than you.",
-    "citedInCcc": [
-      2365
-    ]
+    "citedInCcc": [2365]
   },
   {
     "id": "st-john-chrysostom-ccc-2446",
     "father": "St. John Chrysostom",
     "era": "Nicene & Post-Nicene",
-    "work": "SECTION TWO: THE TEN COMMANDMENTS",
-    "reference": "Cited in CCC 2446",
+    "work": "Homilies on Scripture",
+    "reference": "Patristic Witness • CCC 2446",
     "text": "St. John Chrysostom vigorously recalls this: \"Not to enable the poor to share in our goods is to steal from them and deprive them of life. The goods we possess are not ours, but theirs.\" \"The demands of justice must be satisfied first of all; that which is already due in justice is not to be offered as a gift of charity\":\nWhen we attend to the needs of those in want, we give them what is theirs, not ours. More than performing works of mercy, we are paying a debt of justice.",
-    "citedInCcc": [
-      2446
-    ]
+    "citedInCcc": [2446]
   },
   {
     "id": "st-john-damascene-ccc-2590",
     "father": "St. John Damascene",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: THE REVELATION OF PRAYER",
-    "reference": "Cited in CCC 2590",
-    "text": "\"Prayer is the raising of one's mind and heart to God or the requesting of good things from God\" (St. John Damascene, . 3, 24:PG 94, 1089C).",
-    "citedInCcc": [
-      2590
-    ]
+    "work": "Exposition of the Orthodox Faith",
+    "reference": "St. John Damascene, 3, 24:PG 94, 1089C • CCC 2590",
+    "text": "\"Prayer is the raising of one's mind and heart to God or the requesting of good things from God\" (St. John Damascene 3, 24:PG 94, 1089C).",
+    "citedInCcc": [2590]
   },
   {
     "id": "st-leo-the-great-ccc-412",
     "father": "St. Leo the Great",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER ONE: I BELIEVE IN GOD THE FATHER",
-    "reference": "Cited in CCC 412",
+    "work": "Sermons & Tome of Leo",
+    "reference": "Patristic Witness • CCC 412",
     "text": "But St. Leo the Great responds, \"Christ's inexpressible grace gave us blessings better than those the demon's envy had taken away.\" And St. Thomas Aquinas wrote, \"There is nothing to prevent human nature's being raised up to something greater, even after sin; God permits evil in order to draw forth some greater good. Thus St. Paul says, 'Where sin increased, grace abounded all the more'; and the Exsultet sings, 'O happy fault,. . . which gained for us so great a Redeemer!'\"",
-    "citedInCcc": [
-      412
-    ]
+    "citedInCcc": [412]
   },
   {
     "id": "st-leo-the-great-ccc-568",
     "father": "St. Leo the Great",
     "era": "Nicene & Post-Nicene",
-    "work": "CHAPTER TWO: I BELIEVE IN JESUS CHRIST, THE ONLY SON OF GOD",
-    "reference": "Cited in CCC 568",
-    "text": "Christ's Transfiguration aims at strengthening the apostles' faith in anticipation of his Passion: the ascent on to the \"high mountain\" prepares for the ascent to Calvary. Christ, Head of the Church, manifests what his Body contains and radiates in the sacraments: \"the hope of glory\" ( 1:27; cf.: St. Leo the Great, 51, 3: PL 54, 310C).",
-    "citedInCcc": [
-      568
-    ]
+    "work": "Sermons & Tome of Leo",
+    "reference": "1:27; cf.: St. Leo the Great, 51, 3: PL 54, 310C • CCC 568",
+    "text": "Christ's Transfiguration aims at strengthening the apostles' faith in anticipation of his Passion: the ascent on to the \"high mountain\" prepares for the ascent to Calvary. Christ, Head of the Church, manifests what his Body contains and radiates in the sacraments: \"the hope of glory\" (1:27; cf.: St. Leo the Great, 51, 3: PL 54, 310C).",
+    "citedInCcc": [568]
   }
 ]
