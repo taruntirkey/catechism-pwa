@@ -7,12 +7,14 @@
 	import BrowseDrawer from '../lib/components/BrowseDrawer.svelte';
 	import ParagraphCard from '../lib/components/ParagraphCard.svelte';
 	import GlossaryModal from '../lib/components/GlossaryModal.svelte';
+	import ChurchFathersView from '../lib/components/ChurchFathersView.svelte';
 	import { catechismStore } from '../lib/stores/catechism.svelte';
 
 	let drawerOpen = $state(false);
 	let glossaryOpen = $state(false);
 	let pageSize = $state(50);
 	let scrolled = $state(false);
+	let activeTab = $state<'catechism' | 'fathers'>('catechism');
 
 	const liturgicalBanner = $derived(
 		catechismStore.liturgicalEntries.find((entry) => entry.id === catechismStore.selectedLiturgicalId)
@@ -69,10 +71,34 @@
 		onBookmarks={() => catechismStore.setBookmarksOnly(!catechismStore.bookmarksOnly)}
 		onOpenGlossary={() => (glossaryOpen = true)}
 	/>
-	<SearchAndPillarBar onClearActive={clearActiveFilters} />
-	<BrowseDrawer open={drawerOpen} onClose={() => (drawerOpen = false)} />
-	<GlossaryModal open={glossaryOpen} onClose={() => (glossaryOpen = false)} />
+	<nav class="border-b border-stone-200 bg-[#faf8f5] px-4 dark:border-slate-700 dark:bg-[#121417]" aria-label="Reader view">
+		<div class="mx-auto flex max-w-5xl gap-6">
+			<button
+				type="button"
+				class={`border-b-2 px-1 py-3 text-sm font-medium ${activeTab === 'catechism' ? 'border-amber-700 text-amber-800 dark:text-amber-300' : 'border-transparent text-stone-500'}`}
+				onclick={() => (activeTab = 'catechism')}
+				aria-current={activeTab === 'catechism' ? 'page' : undefined}
+			>Catechism</button>
+			<button
+				type="button"
+				class={`border-b-2 px-1 py-3 text-sm font-medium ${activeTab === 'fathers' ? 'border-purple-700 text-purple-800 dark:text-purple-300' : 'border-transparent text-stone-500'}`}
+				onclick={() => (activeTab = 'fathers')}
+				aria-current={activeTab === 'fathers' ? 'page' : undefined}
+			>Church Fathers</button>
+		</div>
+	</nav>
+	{#if activeTab === 'catechism'}
+		<SearchAndPillarBar onClearActive={clearActiveFilters} />
+		<BrowseDrawer open={drawerOpen} onClose={() => (drawerOpen = false)} />
+		<GlossaryModal open={glossaryOpen} onClose={() => (glossaryOpen = false)} />
+	{/if}
 
+	{#if activeTab === 'fathers'}
+		<ChurchFathersView onOpenCccParagraph={(id) => {
+			activeTab = 'catechism';
+			catechismStore.jumpToParagraph(id);
+		}} />
+	{:else}
 	<main class="mx-auto max-w-5xl px-4 py-6 sm:px-6">
 		{#if liturgicalBanner}
 			<section class="mb-5 rounded-xl border border-amber-300 bg-amber-50 p-5 text-center dark:border-amber-800 dark:bg-amber-950/40">
@@ -109,6 +135,7 @@
 			{/if}
 		{/if}
 	</main>
+	{/if}
 
 	{#if scrolled}
 		<button type="button" class="fixed bottom-5 right-5 z-30 rounded-full bg-stone-800 p-3 text-white shadow-lg hover:bg-stone-700 dark:bg-stone-100 dark:text-stone-900" onclick={backToTop} aria-label="Back to top">
